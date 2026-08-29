@@ -1,0 +1,171 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #f2f4f7;
+  color: #222;
+}
+ 
+ 
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+ 
+  margin-bottom: 30px;
+}
+ 
+ 
+.top h1 {
+  margin: 0;
+  font-size: 28px;
+}
+ 
+ 
+.logout {
+  text-decoration: none;
+  padding: 10px 16px;
+ 
+  background: #333;
+  color: white;
+ 
+  border-radius: 8px;
+}
+ 
+ 
+.led-container {
+  display: flex;
+  gap: 25px;
+ 
+  max-width: 900px;
+  margin: 0 auto;
+}
+ 
+ 
+.led-card {
+  flex: 1;
+ 
+  padding: 30px;
+ 
+  background: white;
+ 
+  border-radius: 18px;
+ 
+  text-align: center;
+ 
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+ 
+ 
+.led-card h2 {
+  font-size: 26px;
+  margin: 10px 0;
+}
+ 
+ 
+.led-card p {
+  color: #666;
+  margin-bottom: 25px;
+}
+ 
+ 
+.led-icon {
+  font-size: 50px;
+}
+ 
+ 
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+ 
+ 
+.btn {
+  padding: 14px 18px;
+ 
+  border: none;
+  border-radius: 10px;
+ 
+  font-size: 16px;
+  font-weight: bold;
+ 
+  cursor: pointer;
+ 
+  transition: transform 0.15s;
+}
+ 
+ 
+.btn:hover {
+  transform: scale(1.03);
+}
+ 
+ 
+.btn-on {
+  background: #28a745;
+  color: white;
+}
+ 
+ 
+.btn-off {
+  background: #dc3545;
+  color: white;
+}
+ 
+ 
+.log-container {
+  max-width: 900px;
+  margin: 30px auto;
+}
+ 
+ 
+.log-container h2 {
+  font-size: 20px;
+}
+ 
+ 
+pre {
+  background: #111;
+  color: #ddd;
+ 
+  padding: 15px;
+ 
+  min-height: 140px;
+ 
+  border-radius: 10px;
+ 
+  white-space: pre-wrap;
+}
+ 
+ 
+.error {
+  color: #b00020;
+}
+ 
+ 
+input {
+  display: block;
+ 
+  margin: 6px 0 12px;
+ 
+  padding: 8px;
+ 
+  width: 240px;
+}
+ 
+ 
+label {
+  display: block;
+ 
+  margin-top: 6px;
+}
+ 
+ 
+@media (max-width: 700px) {
+ 
+  .led-container {
+    flex-direction: column;
+  }
+ 
+}
+tiene menú contextual
